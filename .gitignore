@@ -6,3 +6,5 @@
 CMakeSettings.json
 .vs
 .idea
+config.bat
+node_modules

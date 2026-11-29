@@ -12,6 +12,8 @@ import urllib.parse
 import urllib.request
 import urllib.error
 
+import utils.transport
+import utils.session
 class Error(Exception):
     pass
 
